@@ -1,61 +1,64 @@
-<!-- Replace YOUR_GITHUB_USERNAME everywhere with your GitHub username -->
+<!-- ░░ HACKER / DARK THEME ░░ -->
  
-<!-- Animated wave header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F3864,100:3B82F6&height=200&section=header&text=Bhupendra%20Singh&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=Senior%20Magento%20%2F%20Adobe%20Commerce%20Developer&descAlignY=65&descSize=18" width="100%"/>
+<!-- Matrix-style animated header -->
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,100:0d1117&height=220&section=header&text=BHUPENDRA%20SINGH&fontSize=52&fontColor=00FF41&stroke=00FF41&strokeWidth=1&animation=twinkling&desc=%3C%2F%3E%20Magento%20%7C%20Adobe%20Commerce%20%7C%20Headless%20%3C%2F%3E&descSize=16&descAlignY=72&fontAlignY=42" width="100%"/>
  
-<!-- Typing animation -->
+<!-- Terminal typing animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=620&lines=Adobe+Commerce+Certified+Expert+%F0%9F%8F%86;Magento+2+%7C+Hyv%C3%A4+%7C+PWA+%7C+Headless;GraphQL+%E2%80%A2+React.js+%E2%80%A2+Next.js;PageSpeed+35+%E2%86%92+92+with+Hyv%C3%A4+%E2%9A%A1" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=00FF41&background=0D111700&center=true&vCenter=true&multiline=false&width=640&height=45&lines=%3E+whoami;%3E+Adobe+Commerce+Certified+Expert;%3E+sudo+deploy+--magento2+--hyva+--pwa;%3E+optimizing+PageSpeed...+35+%E2%86%92+92+%E2%9C%94;%3E+access+granted_" alt="terminal typing" />
 </p>
  
-<!-- Badges -->
+<!-- Dark badges -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/bhupendra-singh-0b7b051a1/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:singh.bhupendra25041@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <img src="https://img.shields.io/badge/Adobe_Commerce-Certified_Expert-FA0F00?style=for-the-badge&logo=adobe&logoColor=white"/>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=1F3864&label=PROFILE+VIEWS"/>
+  <a href="https://www.linkedin.com/in/bhupendra-singh-0b7b051a1/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00FF41"/></a>
+  <a href="mailto:singh.bhupendra25041@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=00FF41"/></a>
+  <img src="https://img.shields.io/badge/Adobe_Commerce-Certified_Expert-000000?style=for-the-badge&logo=adobe&logoColor=00FF41&labelColor=000000&color=0d1117"/>
+  <img src="https://komarev.com/ghpvc/?username=Bhupivirus888&style=for-the-badge&color=000000&label=VISITORS&labelColor=0d1117"/>
 </p>
  
 ---
  
-### 👨‍💻 About Me
-- 🛒 **Senior Magento / Adobe Commerce Developer** with 6+ years building B2B & B2C eCommerce
-- ⚡ Specialized in **Hyvä**, **PWA Studio**, **headless commerce** with GraphQL + React/Next.js
-- 🚀 Boosted Grapetree's PageSpeed score from **35 → 92** with a Hyvä migration
-- 🧩 Author of the **Lizha Theme** (Hyvä-based Magento 2 theme)
-- 💬 Ask me about Magento internals, caching, performance & Core Web Vitals
+### `$ cat about_me.txt`
+```bash
+┌──(bhupendra㉿magento)-[~/profile]
+└─$ ./about --verbose
  
-### 🛠️ Tech Stack
+[+] role        : Senior Magento / Adobe Commerce Developer
+[+] experience  : 6+ years  |  B2B & B2C eCommerce
+[+] stack       : Magento 2 · Hyvä · PWA Studio · GraphQL · React · Next.js
+[+] exploit     : PageSpeed 35 → 92 via Hyvä migration (Grapetree)
+[+] built       : Lizha Theme — Hyvä-based Magento 2 theme
+[+] status      : open to remote opportunities_
+```
+ 
+### `$ ls ./tech-stack`
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,mysql,graphql,react,nextjs,nodejs,js,tailwind,redis,elasticsearch,git,bitbucket,python,django&perline=7" />
+  <img src="https://skillicons.dev/icons?i=php,mysql,graphql,react,nextjs,nodejs,js,tailwind,redis,elasticsearch,linux,git,python,django&perline=7&theme=dark" />
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Magento_2-EE672F?style=flat-square&logo=magento&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Hyvä-0A2540?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Alpine.js-8BC0D0?style=flat-square&logo=alpinedotjs&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Varnish-1F3864?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Fastly-FF282D?style=flat-square&logo=fastly&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Magento_2-000000?style=flat-square&logo=magento&logoColor=00FF41"/>
+  <img src="https://img.shields.io/badge/Hyvä-000000?style=flat-square&logoColor=00FF41"/>
+  <img src="https://img.shields.io/badge/Alpine.js-000000?style=flat-square&logo=alpinedotjs&logoColor=00FF41"/>
+  <img src="https://img.shields.io/badge/Varnish-000000?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Fastly-000000?style=flat-square&logo=fastly&logoColor=00FF41"/>
 </p>
  
-### 📊 GitHub Stats
+### `$ top --stats`
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Bhupivirus888&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00FF41&text_color=c9d1d9&icon_color=00FF41&ring_color=00FF41"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhupivirus888&layout=compact&hide_border=true&bg_color=0d1117&title_color=00FF41&text_color=c9d1d9"/>
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"/>
+  <img src="https://streak-stats.demolab.com?user=Bhupivirus888&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakNum=00FF41&sideNums=00FF41&currStreakLabel=00FF41&sideLabels=C9D1D9&dates=8B949E&stroke=00FF41"/>
 </p>
  
-### 📈 Contribution Graph
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+### `$ git log --graph`
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Bhupivirus888&bg_color=0d1117&color=00FF41&line=00FF41&point=FFFFFF&area=true&area_color=00FF41&hide_border=true" width="100%"/>
  
-### 🐍 Contribution Snake
-<!-- Works after the GitHub Action in .github/workflows/snake.yml has run once -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake-dark.svg" />
-  <img alt="snake" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake.svg" width="100%" />
-</picture>
+### `$ ./snake.sh`
+<!-- Appears after the snake workflow has run once (Actions tab -> Run workflow) -->
+<img alt="snake" src="https://raw.githubusercontent.com/Bhupivirus888/Bhupivirus888/output/github-snake-dark.svg" width="100%" />
  
-<!-- Animated footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,100:1F3864&height=120&section=footer" width="100%"/>
+<!-- Footer -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:0d1117&height=60&section=footer&text=%3E%20connection%20closed_&fontSize=16&fontColor=00FF41&fontAlignY=55" width="100%"/>
  
