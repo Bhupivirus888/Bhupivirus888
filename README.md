@@ -30,7 +30,7 @@
 <h3 align="center"><code>$ top --stats</code></h3>
 <p align="center">
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=Bhupivirus888&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00FF41&text_color=c9d1d9&icon_color=00FF41&ring_color=00FF41&custom_title=%24%20git%20stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhupivirus888&layout=compact&hide_border=true&bg_color=0d1117&title_color=00FF41&text_color=c9d1d9&custom_title=%24%20langs"/>
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhupivirus888&layout=compact&hide_border=true&bg_color=0d1117&title_color=00FF41&text_color=c9d1d9&custom_title=%24%20langs"/>
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Bhupivirus888&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakNum=00FF41&sideNums=00FF41&currStreakLabel=00FF41&sideLabels=C9D1D9&dates=8B949E&stroke=00FF41"/>
