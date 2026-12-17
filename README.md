@@ -1,7 +1,7 @@
 <!-- ░░ HACKER / DARK THEME — self-hosted animated SVGs live in ./assets ░░ -->
 
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Bhupendra Singh — Senior Magento / Adobe Commerce Developer"/>
+  <img src="header.svg" width="100%" alt="Bhupendra Singh — Senior Magento / Adobe Commerce Developer"/>
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/terminal.svg" width="85%" alt="terminal: whoami"/>
+  <img src="/terminal.svg" width="85%" alt="terminal: whoami"/>
 </p>
 
 <h3 align="center"><code>$ ls ./tech-stack</code></h3>
