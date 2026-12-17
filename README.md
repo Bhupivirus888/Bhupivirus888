@@ -29,7 +29,7 @@
 
 <h3 align="center"><code>$ top --stats</code></h3>
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Bhupivirus888&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=00FF41&text_color=c9d1d9&icon_color=00FF41&ring_color=00FF41&custom_title=%24%20git%20stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Bhupivirus888&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00FF41&text_color=c9d1d9&icon_color=00FF41&ring_color=00FF41&custom_title=%24%20git%20stats"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhupivirus888&layout=compact&hide_border=true&bg_color=0d1117&title_color=00FF41&text_color=c9d1d9&custom_title=%24%20langs"/>
 </p>
 <p align="center">
