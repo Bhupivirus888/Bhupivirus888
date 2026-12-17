@@ -18,10 +18,10 @@ jobs:
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          # hacker-green snake on a black board
+          # hacker-green snake; empty cells dark, contributions in shades of matrix green
           outputs: |
-            dist/github-snake.svg?palette=github-dark&color_snake=#00FF41&color_dots=#0d1117,#003B00,#008F11,#00C832,#00FF41
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#00FF41&color_dots=#0d1117,#003B00,#008F11,#00C832,#00FF41
+            dist/github-snake.svg?color_snake=#00FF41&color_dots=#161b22,#003B00,#008F11,#00C832,#00FF41&color_dot_border=#0d1117
+            dist/github-snake-dark.svg?color_snake=#00FF41&color_dots=#161b22,#003B00,#008F11,#00C832,#00FF41&color_dot_border=#0d1117
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
